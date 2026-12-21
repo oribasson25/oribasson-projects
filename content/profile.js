@@ -10,8 +10,8 @@ export default {
 
   // One line under your name.
   headline: {
-    en: 'AI Solutions Engineer · Production LLM agents',
-    he: 'הנדסת פתרונות AI · סוכני LLM בפרודקשן',
+    en: 'AI Solution Engineer · Production voice & chat agents',
+    he: 'הנדסת פתרונות AI · סוכני קול וצ׳אט בפרודקשן',
   },
 
   location: { en: 'Israel', he: 'ישראל' },
@@ -35,7 +35,7 @@ export default {
   },
 
   // A PDF of your resume, placed in /public (e.g. '/cv.pdf'). Empty hides the button.
-  cvPdf: '',
+  cvPdf: '/Ori_Basson_CV.pdf',
 
   // A short recorded hello, offered once to each new visitor in a bubble next
   // to Ori (browsers do not allow sound before the first tap). The files live

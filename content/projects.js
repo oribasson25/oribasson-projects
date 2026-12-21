@@ -6,21 +6,31 @@
  * links: { live, repo }, image (a file in /public). Text takes a string or
  * { en, he }.
  */
-const LIBRA = { en: 'AI Solutions Engineering · Libra Insurance', he: 'הנדסת פתרונות AI · ליברה ביטוח' };
+const LIBRA = { en: 'AI Project Management + AI Engineering · Libra Insurance', he: 'ניהול פרויקטי AI והנדסת AI · ליברה ביטוח' };
 
 export default [
   {
     id: 'claims-voice-agent',
-    name: { en: 'Unified Hebrew Voice & Status Agent for Claims', he: 'סוכן קולי מאוחד בעברית לתביעות ולבירור סטטוס' },
-    tagline: { en: 'Inbound voice · Full CRM integration', he: 'שיחות נכנסות · אינטגרציה מלאה ל-CRM' },
+    name: { en: 'Hebrew Voice Agent for Claim Filing', he: 'סוכן קולי בעברית לפתיחת תביעות' },
+    tagline: { en: 'Inbound voice · Full CRM write-back', he: 'שיחות נכנסות · כתיבה מלאה ל-CRM' },
     role: LIBRA,
     description: {
-      en: 'End-to-end claim intake and status inquiry agent in Hebrew with live CRM read/write, validation, and error recovery.',
-      he: 'סוכן בעברית שמטפל מקצה לקצה בפתיחת תביעות ובבירורי סטטוס, עם קריאה וכתיבה חיות ב-CRM, ולידציה ושחזור משגיאות.',
+      en: 'Inbound voice agent that takes a customer through end-to-end claim intake in Hebrew and files the claim directly in the claims CRM. Ori owns the conversation architecture, the tool layer, input validation, and error recovery when the model or the CRM misbehaves.',
+      he: 'סוכן קולי לשיחות נכנסות שמלווה את הלקוח בפתיחת תביעה מקצה לקצה בעברית ופותח את התביעה ישירות ב-CRM של התביעות. בבעלות אורי: ארכיטקטורת השיחה, שכבת הכלים, ולידציה של קלט ושחזור משגיאות כשהמודל או ה-CRM לא מתנהגים כמצופה.',
     },
     highlights: {
-      en: ['~10,000 calls a month', '~70% deflection from human agents'],
-      he: ['כ-10,000 שיחות בחודש', 'כ-70% מהשיחות מטופלות בלי נציג אנושי'],
+      en: ['10,000 calls a month', '70% of claim intake deflected from human agents'],
+      he: ['10,000 שיחות בחודש', '70% מפתיחת התביעות מטופלות בלי נציג אנושי'],
+    },
+  },
+  {
+    id: 'claim-status-agent',
+    name: { en: 'Claim Status Agent', he: 'סוכן לבירור סטטוס תביעה' },
+    tagline: { en: 'Autonomous · Authenticated · Read-only', he: 'אוטונומי · עם אימות זהות · קריאה בלבד' },
+    role: LIBRA,
+    description: {
+      en: 'Authenticates the caller, pulls live claim data from the CRM and resolves status inquiries with no human involvement, removing a high-volume repetitive call type from the call center queue.',
+      he: 'מאמת את זהות הפונה, שולף נתוני תביעה חיים מה-CRM ופותר בירורי סטטוס בלי מעורבות אנושית, וכך מוציא מתור המוקד סוג שיחה חוזר ובנפח גבוה.',
     },
   },
   {

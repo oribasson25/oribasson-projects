@@ -127,7 +127,7 @@ export function ResumeView({ t, lang, onAsk, onOpenChat, stacked }) {
                     <div key={i}>
                       {tx(g.group, lang) && <Eyebrow style={{ marginBottom: 8 }}>{tx(g.group, lang)}</Eyebrow>}
                       <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
-                        {(g.items || []).map((x) => <Chip key={x}>{x}</Chip>)}
+                        {tl(g.items, lang).map((x) => <Chip key={x}>{x}</Chip>)}
                       </div>
                     </div>
                   ))}
