@@ -68,7 +68,13 @@ export default function App() {
     const en = strings('en');
     const name = tx(profile.name, 'en');
     const label = page === 'chat' ? null : page === 'login' ? en.adminSignIn : (en.nav[page] || null);
-    document.title = label ? `${label} · ${name}` : name;
+    const role = tx(profile.headline, 'en').split('·')[0].trim();
+    document.title = label ? `${label} · ${name}` : (role ? `${name} · ${role}` : name);
+    // One canonical address per public page, on the primary host, so search
+    // engines do not fold /resume and /projects into the home page.
+    const canonical = document.querySelector('link[rel="canonical"]');
+    const publicPath = { chat: '/', resume: '/resume', projects: '/projects' }[page];
+    if (canonical && publicPath) canonical.href = `https://www.oribasson.com${publicPath}`;
   }, [page]);
 
   function ask(text) {

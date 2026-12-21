@@ -66,7 +66,7 @@ function renderProfile() {
     return `- ${head}${meta ? ` (${meta})` : ''}${both(e.details) ? ` — ${both(e.details)}` : ''}`;
   });
 
-  const skills = (resume.skills || []).map((g) => `- ${both(g.group) || 'Skills'}: ${(g.items || []).join(', ')}`);
+  const skills = (resume.skills || []).map((g) => `- ${both(g.group) || 'Skills'}: ${bothList(g.items).join(', ')}`);
   const languages = (resume.languages || []).map((l) => `- ${both(l.name)}${both(l.level) ? ` — ${both(l.level)}` : ''}`);
   const certs = (resume.certifications || []).map((x) => `- ${both(x.name)}${x.issuer ? `, ${x.issuer}` : ''}${x.year ? ` (${x.year})` : ''}`);
 
